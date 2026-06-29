@@ -15,22 +15,10 @@ I am especially interested in research projects where we combine:
 
 - **Vision-based robotic manipulation**
   From RGB-D observations to grasp execution, with an emphasis on perception-driven pick-and-place.
-- **Classical geometric approaches**
-  Multi-view geometry, Structure from Motion, point cloud reasoning, plane segmentation, clustering, and visual servoing.
 - **Embodied foundation models**
   Exploring how segmentation models, pose estimators, and VLA-style systems can augment or replace hand-engineered robotics pipelines.
 - **Robot systems**
   ROS/ROS 2, robosuite, Gazebo, motion planning, navigation, and full-stack robotics experimentation.
-
-## What I Work On
-
-My recent work has centered on **Panda manipulation pipelines** that combine:
-
-- SAM-style segmentation with RGB-D unprojection
-- geometry-driven object localization and grasp selection
-- point cloud processing with RANSAC, DBSCAN, convex hulls, and PCA
-- top-down pick execution in simulation
-- comparisons between **classical pipelines** and **foundation-model-based perception**
 
 One current direction I am especially excited about is a **robosuite-based manipulation stack** that benchmarks:
 
@@ -38,24 +26,11 @@ One current direction I am especially excited about is a **robosuite-based manip
 - SAM-style segmentation for object-centric perception
 - foundation-model pose estimation for manipulation in clutter
 - classical baselines versus more general embodied policies
+- VLA based pick and place
 
 I care a lot about building systems that are not just interesting in theory, but are also **reproducible, inspectable, and useful as research baselines**.
 
 ## Pinned / Best Projects
-
-### Vision-Based Manipulation and Perception
-
-- **Geometry-driven grasping and visual servoing**
-  [Panda_simulation_vision_based_grasping](https://github.com/shivam15sharmaulp/Panda_simulation_vision_based_grasping)
-  Gazebo + Panda simulation work for vision-based grasping and visual servoing, including RANSAC-based perception components.
-
-- **Grasping with shape completion assumptions**
-  [Grasping-assuming-symmetry](https://github.com/shivam15sharmaulp/Grasping-assuming-symmetry)
-  Point-cloud-centric grasping work focused on completing object structure under symmetry assumptions for manipulation reasoning.
-
-- **Encoderless visual servoing**
-  [Visual-servoing-robot](https://github.com/shivam15sharmaulp/Visual-servoing-robot)
-  A vision-based manipulation setup for a planar robot, centered on feedback-driven control directly from visual observations.
 
 ### Classical Vision, SLAM, and 3D Reconstruction
 
@@ -66,10 +41,6 @@ I care a lot about building systems that are not just interesting in theory, but
 - **ROS 2 + ORB-SLAM3 integration**
   [ORB_SLAM3_ROS2](https://github.com/shivam15sharmaulp/ORB_SLAM3_ROS2)
   ROS 2 wrapping and deployment work around ORB-SLAM3 for practical SLAM experimentation.
-
-- **Fixed ORB-SLAM3 ROS 2 Humble deployment**
-  [Fixed-ORB-SLAM-3-ROS-2-Humble-With-Docker-Image](https://github.com/shivam15sharmaulp/Fixed-ORB-SLAM-3-ROS-2-Humble-With-Docker-Image)
-  A deployment-oriented ROS 2 Humble setup with Docker support to make SLAM workflows easier to reproduce.
 
 ### Navigation and Robot Planning
 
